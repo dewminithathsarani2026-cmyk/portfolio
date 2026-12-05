@@ -1,155 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dew | Portfolio</title>
 
-<!DOCTYPE html>
-<html>
-<head>
-    <title>Dewmini</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    
+    <link rel="stylesheet" href="./stylesheet/style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header class="navbar">
+      <div class="container nav-inner">
+        <a href="#home" class="logo">Dew<span>.</span></a>
 
-    <link rel="stylesheet" href="stylesheet/style.css">
-</head>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
 
-<body>
-
-    <!-- Header -->
-
-    <header>
-        <h1>My Portfolio</h1>
-
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
+        <nav class="nav-links" id="navLinks">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
         </nav>
-
-       
+      </div>
     </header>
 
-
-    <!-- Home -->
-
-    <section id="home">
-
-        <h1>Hello, I'm Dewmini Thathsarani</h1>
-
-        <h2>Full Stack Developer</h2>
-
-        <p>Welcome to my personal portfolio website.</p>
-
-        <img src="assert/protofilo.jpg.jpeg" alt="protofilo image" class="profile-img">
-        <br>
-
-        <button onclick="welcome()">Click Me</button>
-
-    </section>
-
-
-    <!-- About -->
-
-    <section id="about">
-
-        <h2>About Me</h2>
-
-        <div class="box">
-
-            <p>
-                My name is Dewmini Thathsarani, and I am a Software Engineering student with a passion for databases, backend development and problem-solving. I am currently pursuing my Diploma and Degree in Software Engineering, exploring SQL, normalization, and data structures while building small projects to sharpen my skills.
-            </p>
-
-            <p>
-                My goal is to become a successful Software Engineer who loves turning complex queries into simple solutions. I am always eager to learn and open to internships and collaborations.
-            </p>
-
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="badge">Hello, I'm Dewmini</span>
+          <h1>Dew <span>Portfolio</span></h1>
+          <h3>Web Developer &amp; Creator</h3>
+          <p>
+            Building clean, simple, and responsive websites. Always learning
+            and turning creative ideas into real web projects.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn-primary">View Projects</a>
+            <a href="#contact" class="btn-outline">Contact Me</a>
+          </div>
         </div>
 
-    </section>
-
-
-    <!-- Skills -->
-
-    <section id="skills">
-
-        <h2>My Skills</h2>
-
-        <div class="box">
-
-            <p> <i class="fa-brands fa-html5"></i> HTML</p>
-            <p> <i class="fa-brands fa-css3"></i> CSS</p>
-            <p> <i class="fa-brands fa-js"></i> JavaScript</p>
-            <p> <i class="fa-brands fa-java"></i> Java</p>
-            <p> <i class="fa-solid fa-database"></i> MySQL</p>
-             <p> <i class="fa-brands fa-python"></i> Python</p>
-
+        <div class="hero-img-wrap">
+          <img src="./assert/protofilo.jpg.jpeg" alt="Dew Profile" class="profile-img"  />
         </div>
-
+      </div>
     </section>
 
+    <!-- About Section -->
+    <section id="about" class="section section-alt">
+      <div class="container about-box">
+        <p class="tag">ABOUT ME</p>
+        <h2 class="title">Who I <span>Am</span></h2>
+        <p>
+          Hi! I'm Dewmini Thathsarani. I love creating simple and attractive websites using
+          HTML, CSS, and JavaScript. My focus is on clean design, easy
+          navigation, and continuous learning.
+        </p>
+      </div>
+    </section>
 
-    <!-- Projects -->
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <p class="tag center">SKILLS</p>
+        <h2 class="title center">What I <span>Use</span></h2>
 
-
-    <section id="projects">
-
-        <h2>My Projects</h2>
-
-        <div class="box">
-
-            <div id="projects">
-                <p>Student Management System</p>
-                
-                
-            </div>
-
+        <div class="skills-grid">
+          <div class="card skill-card">
+            <i class="fa-brands fa-html5"></i>
+            <h3>HTML5</h3>
+          </div>
+          <div class="card skill-card">
+            <i class="fa-brands fa-css3-alt"></i>
+            <h3>CSS3</h3>
+          </div>
+          <div class="card skill-card">
+            <i class="fa-brands fa-square-js"></i>
+            <h3>JavaScript</h3>
+          </div>
+          <div class="card skill-card">
+            <i class="fa-solid fa-mobile-screen"></i>
+            <h3>Responsive UI</h3>
+          </div>
         </div>
-
+      </div>
     </section>
 
 
-    <!-- Contact -->
+    
 
-    <section id="contact">
+   
 
-        <h2>Contact Me</h2>
-
-        <div class="box">
-
-            <form onsubmit="sendMessage(event)">
-
-                <input type="text" id="name"
-                placeholder="Enter Your Name" required>
-
-                <input type="email" id="email"
-                placeholder="Enter Your Email" required>
-
-                <textarea id="message"
-                placeholder="Enter Your Message" required></textarea>
-
-                <br>
-
-                <button type="submit">Send Message</button>
-
-            </form>
-
-        </div>
-
-    </section>
-
-
-    <!-- Footer -->
-
-    <footer>
-
-        <p>© 2026 My Portfolio</p>
-
-        <p>All Rights Reserved.</p>
-
-    </footer>
-
-
-    <script src="js/app.js"></script>
-
-</body>
+    <script src="./js/app.js"></script>
+  </body>
 </html>
