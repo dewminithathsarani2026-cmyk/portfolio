@@ -1,0 +1,65 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+:root {
+  --bg: #0d001a;
+  --bg-alt: #140224;
+  --card: #24073d;
+  --accent: violet;
+  --text: #ffffff;
+  --muted: #d6c3e8;
+  --border: rgba(238, 130, 238, 0.35);
+}
+
+body {
+  font-family: "DM Sans", sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+h1,
+h2,
+.logo {
+  font-family: "Playfair Display", serif;
+}
+
+.container {
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.section {
+  padding: 75px 0;
+}
+
+.section-alt {
+  background-color: var(--bg-alt);
+}
+
+.tag {
+  color: var(--accent);
+  font-size: 13px;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+.title {
+  font-size: 38px;
+  margin-bottom: 32px;
+}
+
+.title span,
+.hero h1 span,
+.logo span {
+  color: var(--accent);
+}
+
+.center {
+  text-align: center;
+}
