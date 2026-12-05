@@ -325,3 +325,44 @@ h2,
 .project-links a:hover {
   text-decoration: underline;
 }
+
+/* Contact */
+.contact-box {
+  max-width: 600px;
+  margin: 0 auto;
+  background-color: var(--bg-alt);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 36px 28px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 13px 15px;
+  border-radius: 10px;
+  border: 1px solid #47345e;
+  background-color: #100d1c;
+  color: var(--text);
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: var(--accent);
+}
+
+.form-status {
+  margin-top: 12px;
+  text-align: center;
+  color: var(--accent);
+  font-size: 14px;
+}
