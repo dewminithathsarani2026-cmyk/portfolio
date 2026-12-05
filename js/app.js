@@ -9,21 +9,29 @@ const projects = [
     image: "./assert/protofilo.jpg.jpeg",
     tags: ["HTML", "CSS", "JavaScript"],
     liveLink: "https://example.com",
-    githubLink: "https://github.com/"
+    githubLink: "https://github.com/dewminithathsarani2026-cmyk/portfolio"
   },
   {
-    title: "Project Two Name",
-    description: "Short description about what this project does and what you built.",
-    image: "./assert/protofilo.jpg.jpeg",
+    title: "Resturent menu and cafe shoecase",
+    description: "A responsive cafe and restaurant showcase website displaying featured menu items and dining highlights with a clean HTML and CSS layout.",
+    image: "./assert/resturentpro.png",
     tags: ["HTML", "CSS"],
     liveLink: "https://example.com",
-    githubLink: "https://github.com/"
+    githubLink: "https://github.com/dewminithathsarani2026-cmyk/Restaurant-menu-and-cafe-showcase-Team-project"
   },
   {
-    title: "Project Three Name",
-    description: "Another project description. Replace the image path and links with your own.",
-    image: "./assert/protofilo.jpg.jpeg",
-    tags: ["JavaScript", "UI Design"],
+    title: " Number Gessing gamer",
+    description: "An interactive browser number guessing game where players guess a hidden number with helpful hints and clean UI styling.",
+    image: "./assert/gamepro.png",
+    tags: ["HTML", "CSS", "JavaScript"],
+    liveLink: "",
+    githubLink: "https://github.com/dewminithathsarani2026-cmyk/number-gessing-game"
+  },
+  {
+    title: " Animal-shelter-pet-adoption-center",
+    description: "A friendly pet adoption center webpage designed to showcase adoptable animals and shelter information using structured HTML and CSS.",
+    image: "./assert/animalpro.png",
+    tags: ["HTML", "CSS"],
     liveLink: "",
     githubLink: "https://github.com/"
   }
