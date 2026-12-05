@@ -9,7 +9,7 @@ const projects = [
     image: "./assert/protofilo.jpg.jpeg",
     tags: ["HTML", "CSS", "JavaScript"],
     liveLink: "https://example.com",
-    githubLink: "https://github.com/dewminithathsarani2026-cmyk/portfolio"
+    githubLink: "https://github.com/"
   },
   {
     title: "Resturent menu and cafe shoecase",
@@ -17,7 +17,7 @@ const projects = [
     image: "./assert/resturentpro.png",
     tags: ["HTML", "CSS"],
     liveLink: "https://example.com",
-    githubLink: "https://github.com/dewminithathsarani2026-cmyk/Restaurant-menu-and-cafe-showcase-Team-project"
+    githubLink: "https://github.com/"
   },
   {
     title: " Number Gessing gamer",
@@ -25,7 +25,7 @@ const projects = [
     image: "./assert/gamepro.png",
     tags: ["HTML", "CSS", "JavaScript"],
     liveLink: "",
-    githubLink: "https://github.com/dewminithathsarani2026-cmyk/number-gessing-game"
+    githubLink: "https://github.com/"
   },
   {
     title: " Animal-shelter-pet-adoption-center",
